@@ -1,0 +1,6 @@
+{
+  "version": "0.9.0",
+  "sha256": "fccecbca73416ac50c0fbeca1efceadb0d3b89aeebc2016b862d027f6e43cb29",
+  "url": "https://raw.githubusercontent.com/Kisereyli/husk/dist/Husk-0.9.0.exe",
+  "notes": "Process-count audit: new tweaks for Cross-Device Resume, Connected Devices Platform, clipboard sync service, Storage Spaces service, Health telemetry, grouped svchost, and optional scheduled tasks. All Pro, all with Undo."
+}
